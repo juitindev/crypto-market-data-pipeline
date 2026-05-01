@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environments / secrets
+.env
+.env.local
+secrets/
+
+# Data and logs
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+data/
+logs/
+
+# Build / dist
+.venv/
+venv/
+dist/
+build/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# Backup files
+*.bak
+*.bak.*
